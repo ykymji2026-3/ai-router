@@ -1,0 +1,2 @@
+"""Copilot provider integration."""
+
